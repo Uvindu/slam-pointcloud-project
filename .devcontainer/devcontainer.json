@@ -1,0 +1,16 @@
+{
+  "name": "SLAM PointCloud",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "ms-vscode.cmake-tools"
+      ]
+    }
+  },
+  "postCreateCommand": "cmake --preset debug && cmake --build --preset debug -j 4"
+}
